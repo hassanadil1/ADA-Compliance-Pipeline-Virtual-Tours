@@ -1,0 +1,14 @@
+{
+  "institution": "Nicholls State University",
+  "original_tour_url": "https://tours.panoraproperties.com/Nicholls-State-Tour/index.htm",
+  "cta_links": [
+    { "label": "Apply", "url": "https://www.nicholls.edu/admissions/" },
+    { "label": "Visit", "url": "https://www.nicholls.edu/admissions/visit/" },
+    { "label": "Get Info", "url": "https://www.nicholls.edu/about/" }
+  ],
+  "image_links": [
+    "https://drive.google.com/file/d/11M7FRLBkvOO8ScbfPBr8-bQhFZJsn-ZU/view?usp=sharing",
+    "https://drive.google.com/file/d/1h2486ZaFs4_LERprHJMQTCZB-PcjkIq0/view?usp=drive_link",
+    "https://drive.google.com/file/d/19jn_9zHZzUTfY7Ix6eIf0jpCuzUFICZa/view?usp=drive_link"
+  ]
+}

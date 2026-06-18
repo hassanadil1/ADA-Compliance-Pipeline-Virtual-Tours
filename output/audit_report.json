@@ -1,0 +1,520 @@
+{
+  "audit_date": "2026-04-16T22:43:26.417958",
+  "file_audited": "output\\tour.html",
+  "standard": "WCAG 2.1 + 2.2 Level AA",
+  "summary": {
+    "total_checks": 63,
+    "pass": 52,
+    "fail": 0,
+    "warn": 0,
+    "na": 11,
+    "manual_review": 0,
+    "errors": 0
+  },
+  "results": [
+    {
+      "sc": "1.1.1",
+      "name": "Non-text Content",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "All 3 images have alt text; SVGs properly handled."
+    },
+    {
+      "sc": "1.2.1",
+      "name": "Audio-only and Video-only (Prerecorded)",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "N/A",
+      "details": "No audio-only or video-only content detected."
+    },
+    {
+      "sc": "1.2.2",
+      "name": "Captions (Prerecorded)",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "N/A",
+      "details": "No prerecorded video content detected."
+    },
+    {
+      "sc": "1.2.3",
+      "name": "Audio Description or Media Alternative",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "N/A",
+      "details": "No prerecorded video content detected."
+    },
+    {
+      "sc": "1.3.1",
+      "name": "Info and Relationships",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "Semantic landmarks, headings, labels, and ARIA roles properly structured."
+    },
+    {
+      "sc": "1.3.2",
+      "name": "Meaningful Sequence",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "DOM order follows logical heading hierarchy."
+    },
+    {
+      "sc": "1.3.3",
+      "name": "Sensory Characteristics",
+      "level": "A",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "No instructions relying solely on sensory characteristics detected."
+    },
+    {
+      "sc": "1.2.4",
+      "name": "Captions (Live)",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "N/A",
+      "details": "No live audio content detected on static tour page."
+    },
+    {
+      "sc": "1.2.5",
+      "name": "Audio Description (Prerecorded)",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "N/A",
+      "details": "No prerecorded video content detected."
+    },
+    {
+      "sc": "1.3.4",
+      "name": "Orientation",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "No orientation restrictions detected."
+    },
+    {
+      "sc": "1.3.5",
+      "name": "Identify Input Purpose",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "N/A",
+      "details": "No personal data input fields detected."
+    },
+    {
+      "sc": "1.4.3",
+      "name": "Contrast (Minimum)",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "Body text: 15.4:1 (PASS); Header text: 9.0:1 (PASS); Link text: 7.0:1 (PASS); Category label: 8.4:1 (PASS); Building card: 7.3:1 (PASS); Footer link: 11.0:1 (PASS); Caption text: 21.0:1 (PASS); Keyboard hint: 13.8:1 (PASS)"
+    },
+    {
+      "sc": "1.4.4",
+      "name": "Resize Text",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "No viewport scaling restrictions; text resizable to 200%+."
+    },
+    {
+      "sc": "1.4.5",
+      "name": "Images of Text",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "No images of text detected; real text used throughout."
+    },
+    {
+      "sc": "1.4.10",
+      "name": "Reflow",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "Responsive viewport and media queries detected. Manual verification at 320px/400% recommended."
+    },
+    {
+      "sc": "1.4.11",
+      "name": "Non-text Contrast",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "Button border: 7.5:1 (PASS); Focus outline: 21.0:1 (PASS); Card border: 4.4:1 (PASS)"
+    },
+    {
+      "sc": "1.4.12",
+      "name": "Text Spacing",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "Line-height set; layout uses flexible containers. Manual bookmarklet test recommended."
+    },
+    {
+      "sc": "1.4.13",
+      "name": "Content on Hover or Focus",
+      "level": "AA",
+      "principle": "Perceivable",
+      "status": "PASS",
+      "details": "Hover styles present but no additional content triggered on hover/focus. Basic CSS hover is fine."
+    },
+    {
+      "sc": "2.1.1",
+      "name": "Keyboard",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "26 interactive elements using native HTML; keyboard handlers detected."
+    },
+    {
+      "sc": "2.1.2",
+      "name": "No Keyboard Trap",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "No focus traps detected; native elements used. Escape key handler present for viewer."
+    },
+    {
+      "sc": "2.2.1",
+      "name": "Timing Adjustable",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "setTimeout used only for ARIA live region announcement delay (accessibility pattern)."
+    },
+    {
+      "sc": "2.2.2",
+      "name": "Pause, Stop, Hide",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Animations present but prefers-reduced-motion is respected."
+    },
+    {
+      "sc": "2.3.1",
+      "name": "Three Flashes or Below Threshold",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "No flashing content detected."
+    },
+    {
+      "sc": "2.4.1",
+      "name": "Bypass Blocks",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Skip-to-main-content link found targeting <main> landmark."
+    },
+    {
+      "sc": "2.4.2",
+      "name": "Page Titled",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Page title: \"Nicholls State University | Accessible Virtual Campus Tour\""
+    },
+    {
+      "sc": "2.4.3",
+      "name": "Focus Order",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "No positive tabindex values; focus order follows DOM order."
+    },
+    {
+      "sc": "2.4.4",
+      "name": "Link Purpose (In Context)",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "All 18 links have descriptive text or aria-label."
+    },
+    {
+      "sc": "2.5.1",
+      "name": "Pointer Gestures",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Button controls provide single-pointer alternatives for all viewer interactions."
+    },
+    {
+      "sc": "2.5.2",
+      "name": "Pointer Cancellation",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Click events (up-event) used for activation; pointer cancellation supported."
+    },
+    {
+      "sc": "2.5.3",
+      "name": "Label in Name",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "All visible labels contained within their accessible names."
+    },
+    {
+      "sc": "2.5.4",
+      "name": "Motion Actuation",
+      "level": "A",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "No device motion actuation detected; button alternatives provided for viewer."
+    },
+    {
+      "sc": "2.1.4",
+      "name": "Character Key Shortcuts",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Keyboard shortcuts scoped to focused viewer element (not global)."
+    },
+    {
+      "sc": "2.4.5",
+      "name": "Multiple Ways",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Multiple navigation methods: nav=True, dropdown=True, links=True."
+    },
+    {
+      "sc": "2.4.6",
+      "name": "Headings and Labels",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "All 8 headings have descriptive text."
+    },
+    {
+      "sc": "2.4.7",
+      "name": "Focus Visible",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Focus-visible styles with outline defined for interactive elements."
+    },
+    {
+      "sc": "3.1.1",
+      "name": "Language of Page",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "<html lang=\"en\"> set."
+    },
+    {
+      "sc": "3.2.1",
+      "name": "On Focus",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "No context changes triggered on focus."
+    },
+    {
+      "sc": "3.2.2",
+      "name": "On Input",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "Select element uses change event for scene navigation (expected user-initiated action with announcement)."
+    },
+    {
+      "sc": "3.3.1",
+      "name": "Error Identification",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "N/A",
+      "details": "No form submissions requiring error identification."
+    },
+    {
+      "sc": "3.3.2",
+      "name": "Labels or Instructions",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "All form controls have associated labels."
+    },
+    {
+      "sc": "3.1.2",
+      "name": "Language of Parts",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "Page content is in a single language (English). No foreign-language passages requiring lang attributes detected."
+    },
+    {
+      "sc": "3.2.3",
+      "name": "Consistent Navigation",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "Single-page tour with consistent navigation structure (nav, viewer, stops)."
+    },
+    {
+      "sc": "3.2.4",
+      "name": "Consistent Identification",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "Repeating components use consistent naming (Back to Top: 3, Supplemental: 3)."
+    },
+    {
+      "sc": "3.3.3",
+      "name": "Error Suggestion",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "N/A",
+      "details": "No form submissions requiring error suggestions."
+    },
+    {
+      "sc": "3.3.4",
+      "name": "Error Prevention (Legal, Financial, Data)",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "N/A",
+      "details": "No legal/financial transactions on this tour page."
+    },
+    {
+      "sc": "4.1.2",
+      "name": "Name, Role, Value",
+      "level": "A",
+      "principle": "Robust",
+      "status": "PASS",
+      "details": "All 7 buttons and 18 links have accessible names; ARIA states correct."
+    },
+    {
+      "sc": "4.1.3",
+      "name": "Status Messages",
+      "level": "AA",
+      "principle": "Robust",
+      "status": "PASS",
+      "details": "ARIA live region with role='status' and announce() function handles dynamic messages."
+    },
+    {
+      "sc": "3.2.6",
+      "name": "Consistent Help",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "PASS",
+      "details": "Footer with help/contact information present in consistent location."
+    },
+    {
+      "sc": "3.3.7",
+      "name": "Redundant Entry",
+      "level": "A",
+      "principle": "Understandable",
+      "status": "N/A",
+      "details": "No multi-step forms requiring redundant entry prevention."
+    },
+    {
+      "sc": "2.4.11",
+      "name": "Focus Not Obscured (Minimum)",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Sticky header present with scroll-padding-top to prevent focus obscuring."
+    },
+    {
+      "sc": "2.5.7",
+      "name": "Dragging Movements",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "No dragging interactions detected; button alternatives provided."
+    },
+    {
+      "sc": "2.5.8",
+      "name": "Target Size (Minimum)",
+      "level": "AA",
+      "principle": "Operable",
+      "status": "PASS",
+      "details": "Interactive targets use min-height: 44px (exceeds 24px minimum)."
+    },
+    {
+      "sc": "3.3.8",
+      "name": "Accessible Authentication (Minimum)",
+      "level": "AA",
+      "principle": "Understandable",
+      "status": "N/A",
+      "details": "No authentication mechanism on this page."
+    },
+    {
+      "sc": "VT-5.1",
+      "name": "Panorama Alt Text Quality",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "All 3 panoramic images have quality alt text."
+    },
+    {
+      "sc": "VT-5.2",
+      "name": "Tour Keyboard Navigation",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "Keyboard features: tabindex on images/descriptions, arrow key pan controls, Escape to reset, keyboard instructions provided."
+    },
+    {
+      "sc": "VT-5.3",
+      "name": "Tour Focus Indicators",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "Focus indicators defined with outline for interactive tour elements."
+    },
+    {
+      "sc": "VT-5.4",
+      "name": "Tour ARIA & Semantic HTML",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "All landmarks present (header, main, nav, footer), articles for stops, ARIA live region, groups."
+    },
+    {
+      "sc": "VT-5.5",
+      "name": "No Autoplay Media",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "No autoplay audio or video content."
+    },
+    {
+      "sc": "VT-5.6",
+      "name": "Reduced Motion Support",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "prefers-reduced-motion media query detected and respected."
+    },
+    {
+      "sc": "VT-5.7",
+      "name": "Responsive & Zoom",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "Responsive features: responsive media queries, 44px minimum touch targets, max-width constraints."
+    },
+    {
+      "sc": "VT-5.8",
+      "name": "High Contrast Mode Support",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "forced-colors media query present for Windows High Contrast support."
+    },
+    {
+      "sc": "VT-5.9",
+      "name": "Tour Navigation & Wayfinding",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "Navigation features: skip navigation, table of contents / quick links, back-to-top links, dropdown scene selector."
+    },
+    {
+      "sc": "VT-PRINT",
+      "name": "Print Styles",
+      "level": "Tour",
+      "principle": "Tour-Specific",
+      "status": "PASS",
+      "details": "Print stylesheet present."
+    }
+  ]
+}

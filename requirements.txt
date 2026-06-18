@@ -1,0 +1,12 @@
+# ADA-Compliant Virtual Tour Pipeline
+#
+# Core pipeline (stages 1-4) uses Python standard library only.
+# The AI enrichment stage (stage 0) requires the Google GenAI package.
+
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+
+# Optional tools for enhanced testing (not required by the pipeline):
+#   pip install axe-selenium-python  # Browser-based axe audit
+#   pip install selenium             # For browser automation
+#   pip install Pillow               # For image verification
